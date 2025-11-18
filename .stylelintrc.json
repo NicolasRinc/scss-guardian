@@ -1,0 +1,9 @@
+{
+  "extends": "stylelint-config-standard",
+  "rules": {
+    "color-named": "never",
+    "selector-class-pattern": "^[a-z0-9\\-_]+$",
+    "max-nesting-depth": 3,
+    "declaration-no-important": true
+  }
+}

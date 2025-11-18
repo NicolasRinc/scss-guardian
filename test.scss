@@ -1,0 +1,162 @@
+
+
+$color-primary: #ff6600;
+$color-secondary: #4a4a4a;
+
+$font-lg: 39px;
+$font-md: 32px;
+$font-sm: 28px;
+
+$gap-lg: 80px;
+$gap-md: 20px;
+$gap-sm: 16px;
+
+.details-genetic-life {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 1344px;
+  width: 100%;
+
+  &__heading {
+    text-align: center;
+    font-size: $font-lg;
+    margin-top: 0;
+
+    &::after {
+      content: '';
+      display: block;
+      width: 270px;
+      height: 5px;
+      margin: 16px auto 0;
+      border-radius: 4px;
+      background-color: $color-primary;
+    }
+  }
+  &__content {
+    display: flex;
+    align-items: center;
+
+    gap: $gap-lg;
+  }
+
+  @include resolutions.tablet {
+    padding-inline: 32px;
+
+    &__heading {
+      font-size: $font-md;
+    }
+
+    &__content {
+      flex-direction: column-reverse;
+      gap: $gap-md;
+    }
+  }
+
+  @include resolutions.mobile {
+    padding-inline: 24px;
+
+    &__heading {
+      font-size: $font-sm;
+    }
+
+    &__content {
+      flex-direction: column-reverse;
+      gap: $gap-sm;
+    }
+  }
+
+  &__text {
+    width: 60%;
+    font-size: 24px;
+
+    &-title {
+      font-size: $font-lg;
+      color: $color-primary;
+    }
+
+    &-subtitle {
+      color: $color-secondary;
+    }
+
+    &-list {
+      display: flex;
+      flex-direction: column;
+
+      gap: 24px;
+      list-style-image: url('@common/assets/icons/check.svg');
+
+      li {
+        padding-left: 14px;
+      }
+    }
+
+    &-advice {
+      font-size: 18px;
+    }
+
+    @include resolutions.tablet {
+      width: 100%;
+      font-size: 20px;
+
+      &-title {
+        font-size: $font-md;
+      }
+
+      &-list {
+        gap: $gap-md;
+      }
+
+      &-advice {
+        font-size: 16px;
+      }
+    }
+
+    @include resolutions.mobile {
+      width: 100%;
+      font-size: 16px;
+
+      &-title {
+        font-size: $font-sm;
+      }
+
+      &-list {
+        gap: $gap-sm;
+      }
+
+      &-list {
+        gap: $gap-sm;
+      }
+
+      &-advice {
+        font-size: 14px;
+      }
+    }
+  }
+
+  &__image {
+    width: 40%;
+
+    img {
+      width: 100%;
+      height: auto;
+
+      mask-image:
+        linear-gradient(to top, transparent 0%, black 10%, black 95%, transparent 100%),
+        linear-gradient(to left, transparent 0%, black 10%, black 90%, transparent 100%);
+      -webkit-mask-image:
+        linear-gradient(to top, transparent 0%, black 10%, black 95%, transparent 100%),
+        linear-gradient(to left, transparent 0%, black 10%, black 90%, transparent 100%);
+      mask-composite: intersect;
+      -webkit-mask-composite: destination-in;
+    }
+
+    @include resolutions.tablet {
+      width: 60%;
+    }
+
+    @include resolutions.mobile {
+      width: 70%;
+    }
+  }
+}
