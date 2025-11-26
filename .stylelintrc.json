@@ -1,9 +1,23 @@
 {
-  "extends": "stylelint-config-standard",
+  "customSyntax": "postcss-scss",
+
+  "plugins": [
+    "stylelint-scss"
+  ],
+
+  "extends": [
+    "stylelint-config-standard"
+  ],
+
   "rules": {
+    "at-rule-no-unknown": null,
+    "scss/at-rule-no-unknown": true,
+
     "color-named": "never",
     "selector-class-pattern": "^[a-z0-9\\-_]+$",
     "max-nesting-depth": 3,
-    "declaration-no-important": true
+    "declaration-no-important": true,
+
+    "property-no-vendor-prefix": null
   }
 }

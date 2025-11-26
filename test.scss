@@ -1,6 +1,6 @@
+@use '@common/styles/resolutions.scss' as resolutions;
 
-
-$color-primary: #ff6600;
+$color-primary: #f60;
 $color-secondary: #4a4a4a;
 
 $font-lg: 39px;
@@ -33,10 +33,10 @@ $gap-sm: 16px;
       background-color: $color-primary;
     }
   }
+  
   &__content {
     display: flex;
     align-items: center;
-
     gap: $gap-lg;
   }
 
@@ -82,7 +82,6 @@ $gap-sm: 16px;
     &-list {
       display: flex;
       flex-direction: column;
-
       gap: 24px;
       list-style-image: url('@common/assets/icons/check.svg');
 
@@ -124,10 +123,6 @@ $gap-sm: 16px;
         gap: $gap-sm;
       }
 
-      &-list {
-        gap: $gap-sm;
-      }
-
       &-advice {
         font-size: 14px;
       }
@@ -140,13 +135,12 @@ $gap-sm: 16px;
     img {
       width: 100%;
       height: auto;
-
       mask-image:
-        linear-gradient(to top, transparent 0%, black 10%, black 95%, transparent 100%),
-        linear-gradient(to left, transparent 0%, black 10%, black 90%, transparent 100%);
+        linear-gradient(to top, transparent 0%, #000 10%, #000 95%, transparent 100%),
+        linear-gradient(to left, transparent 0%, #000 10%, #000 90%, transparent 100%);
       -webkit-mask-image:
-        linear-gradient(to top, transparent 0%, black 10%, black 95%, transparent 100%),
-        linear-gradient(to left, transparent 0%, black 10%, black 90%, transparent 100%);
+        linear-gradient(to top, transparent 0%, #000 10%, #000 95%, transparent 100%),
+        linear-gradient(to left, transparent 0%, #000 10%, #000 90%, transparent 100%);
       mask-composite: intersect;
       -webkit-mask-composite: destination-in;
     }
