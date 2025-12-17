@@ -1,0 +1,131 @@
+@use '@common/styles/resolutions.scss' as resolutions;
+
+.details-genetic-life {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  max-width: 1344px;
+  width: 100%;
+
+  @include resolutions.tablet {
+    padding-inline: 32px;
+  }
+  @include resolutions.mobile {
+    padding-inline: 24px;
+  }
+  h2 {
+    text-align: center;
+
+    font-size: 39px;
+    margin-top: 0;
+
+    @include resolutions.tablet {
+      font-size: 32px;
+    }
+    @include resolutions.mobile {
+      font-size: 28px;
+    }
+    &::after {
+      content: '';
+      display: block;
+      width: 270px;
+      height: 5px;
+      border-radius: 4px;
+      background-color: #ff6600;
+      margin: 16px auto 0 auto;
+    }
+  }
+  &__content {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+
+    @include resolutions.tablet {
+      flex-direction: column-reverse;
+      gap: 20px;
+    }
+
+    @include resolutions.mobile {
+      flex-direction: column-reverse;
+      gap: 20px;
+    }
+  }
+    &__text {
+      font-size: 24px;
+      width: 60%;
+
+      @include resolutions.tablet {
+        width: 100%;
+        font-size: 20px;
+      }
+      @include resolutions.mobile {
+        width: 100%;
+        font-size: 16px;
+      }
+      &-title {
+        font-size: 39px;
+        color: #ff6600;
+        @include resolutions.tablet {
+          font-size: 32px;
+        }
+        @include resolutions.mobile {
+          font-size: 28px;
+        }
+      }
+
+      &-subtitle {
+        color: #4a4a4a;
+      }
+      &-list {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        list-style-image: url('@common/assets/icons/check.svg');
+        @include resolutions.tablet {
+          gap: 20px;
+        }
+
+        @include resolutions.mobile {
+          gap: 16px;
+        }
+        li {
+          padding-left: 14px;
+        }
+      }
+      &-advice {
+        font-size: 18px;
+        @include resolutions.tablet {
+          font-size: 16px;
+        }
+        @include resolutions.mobile {
+          font-size: 14px;
+        }
+      }
+    }
+
+    &__image {
+      width: 40%;
+
+      @include resolutions.tablet {
+        width: 60%;
+      }
+
+      @include resolutions.mobile {
+        width: 70%;
+      }
+      img {
+        width: 100%;
+        height: auto;
+
+        mask-image:
+          linear-gradient(to top, transparent 0%, black 10%, black 95%, transparent 100%),
+          linear-gradient(to left, transparent 0%, black 10%, black 90%, transparent 100%);
+        -webkit-mask-image:
+          linear-gradient(to top, transparent 0%, black 10%, black 95%, transparent 100%),
+          linear-gradient(to left, transparent 0%, black 10%, black 90%, transparent 100%);
+        mask-composite: intersect;
+        -webkit-mask-composite: destination-in;
+        }
+    }
+    
+}
