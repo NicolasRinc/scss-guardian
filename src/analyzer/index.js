@@ -20,6 +20,8 @@ async function analyzeCSS() {
       configFile: ".stylelintrc.json",
     });
 
+   
+
     if (result.errored) {
       console.log("❌ Se encontraron errores de Stylelint:");
       result.results[0].warnings.forEach((warn) => {
@@ -29,10 +31,10 @@ async function analyzeCSS() {
       console.log("✅ El archivo cumple con todas las reglas de Stylelint.");
     }
 
-    // Variables
+    
     runVariableScanByProperty(css);
 
-    // Includes
+    
     console.log("\n📌 Análisis de @include:\n");
 
     if (includeErrors.length === 0) {
